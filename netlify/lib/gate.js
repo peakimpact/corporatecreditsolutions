@@ -22,6 +22,7 @@ const LINKS = {
   '/go/growegy': ['Growegy', 'https://growegy.com/small-business/net30-application/ref/peakimpactmanagementllc/'],
   '/go/coast-to-coast': ['Coast To Coast', 'https://www.coasttocoastofficesupply.com/register?track=COS-P6VWA'],
   '/go/bluevine': ['Bluevine', 'https://www.bluevine.com/'],
+  '/go/billcutterz': ['BillCutterz', 'https://billcutterz.com/for-business.html?p=GLOBALCONSUMERNETWORKINGINC'],
   '/go/fair-figure': ['Fair Figure', 'https://fairfigure.com/?fpr=michelle52'],
 }
 
